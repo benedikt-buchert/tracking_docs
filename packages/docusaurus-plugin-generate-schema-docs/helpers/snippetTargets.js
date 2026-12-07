@@ -1,41 +1,4 @@
 export const DEFAULT_SNIPPET_TARGET_ID = 'web-datalayer-js';
-export const FIREBASE_SNIPPET_SOURCES = [
-  {
-    id: 'firebase-analytics-android-events',
-    url: 'https://firebase.google.com/docs/analytics/android/events',
-    reviewedAt: '2026-03-05',
-  },
-  {
-    id: 'firebase-analytics-ios-events',
-    url: 'https://firebase.google.com/docs/analytics/ios/events',
-    reviewedAt: '2026-03-05',
-  },
-  {
-    id: 'firebase-analytics-screenviews',
-    url: 'https://firebase.google.com/docs/analytics/screenviews',
-    reviewedAt: '2026-03-05',
-  },
-  {
-    id: 'firebase-android-event-reference',
-    url: 'https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Event',
-    reviewedAt: '2026-03-05',
-  },
-  {
-    id: 'firebase-android-param-reference',
-    url: 'https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Param',
-    reviewedAt: '2026-03-05',
-  },
-  {
-    id: 'firebase-ios-constants-reference',
-    url: 'https://firebase.google.com/docs/reference/ios/firebaseanalytics/api/reference/Constants',
-    reviewedAt: '2026-03-05',
-  },
-  {
-    id: 'firebase-android-user-property-reference',
-    url: 'https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.UserProperty',
-    reviewedAt: '2026-03-05',
-  },
-];
 
 const FIREBASE_PREDEFINED_EVENTS = new Set([
   'ad_impression',
